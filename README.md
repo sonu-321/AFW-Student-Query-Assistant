@@ -38,9 +38,12 @@ The workflow uses approved knowledge sources and includes a review process for c
 - Responsible AI implementation
 
 ### Project Documentation
-The detailed project report and workflow screenshots will be added to this repository.
+The detailed project report, including step-by-step workflow screenshots, is included in this repository.
 
 ### Project Status
 Classroom simulation – AI & the Future of Work, Session 3.
+
+project report - [AFW Student Query Assistant - project report.docx](https://github.com/user-attachments/files/35837644/AFW.Student.Query.Assistant.-.project.report.docx)
+
 
 
